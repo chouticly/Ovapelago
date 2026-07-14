@@ -57,6 +57,9 @@ Refer to [Guide to Run Archipelago from Source Code on macOS](../worlds/generic/
 If your Linux distribution ships a compatible Python version (see [General](#general)) and pip, you can use that,
 otherwise you may need to install Python from a 3rd party. Refer to documentation of your Linux distribution.
 
+For AlmaLinux VPS deployment behind an HTTP proxy with the website on a unique port, see
+[Install WebHost on AlmaLinux Behind a Proxy](install%20on%20almalinux%20behind%20proxy.md).
+
 Installing a C compiler is usually optional. The package is typically named `gcc`, sometimes another package with the
 base build tools may be required, i.e. `build-essential` (Debian/Ubuntu) or `base-devel` (Arch).
 

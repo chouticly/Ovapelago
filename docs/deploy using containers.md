@@ -4,6 +4,9 @@ If you just want to play and there is a compiled version available on the [Archi
 To build the full Archipelago software stack, refer to [Running From Source](running%20from%20source.md).
 Follow these steps to build and deploy a containerized instance of the web host software, optionally integrating [Gunicorn](https://gunicorn.org/) WSGI HTTP Server running behind the [nginx](https://nginx.org/) reverse proxy.
 
+For a native AlmaLinux VPS install that uses an outbound HTTP proxy and binds the site to a unique port, see
+[Install WebHost on AlmaLinux Behind a Proxy](install%20on%20almalinux%20behind%20proxy.md).
+
 
 ## Building the Container Image
 
