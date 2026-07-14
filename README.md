@@ -126,6 +126,9 @@ installer, or AppImage for Linux-based systems.
 If you are a developer or are running on a platform with no compiled releases available, please see our doc on
 [running Archipelago from source](docs/running%20from%20source.md).
 
+Self-hosting the WebHost on AlmaLinux behind an HTTP proxy (unique site port) is covered in
+[docs/install on almalinux behind proxy.md](docs/install%20on%20almalinux%20behind%20proxy.md).
+
 ## Related Repositories
 
 This project makes use of multiple other projects. We wouldn't be here without these other repositories and the
